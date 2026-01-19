@@ -1,0 +1,136 @@
+body {
+    background-color: lightcyan;
+    color: #333;
+    line-height: 1.6;
+}
+.logo {
+    float: left;
+    height: 50px;
+    width: 50px;
+    margin-right: 50px;
+}
+
+nav {
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 0px 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+.mala-fotka{
+    width: 200px;
+    height: 250px;
+    border: 2px solid black;
+    margin-top: 20px;  
+}
+
+table {
+    border: 2px solid black;
+    margin-top: 20px;
+    border-collapse: collapse;
+    margin: auto;
+    margin-top: 50px;
+
+}
+
+td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+.zvyrazni1 {
+    background-color: orange;
+    border: black 2px solid;
+}
+
+.zvyrazni2 {
+    background-color: lightblue;
+    border: black 2px solid;
+}
+
+.zvyrazni3 {
+    background-color: white;
+    border: black 2px solid;
+}
+
+.formular {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.formular h2 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.karta {
+    width: 45%;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.karta img {
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+.karta h3 {
+    margin-top: 10px;
+}
+
+.nadpis-zoznamu {
+    background-color: paleturquoise;
+    color: black;
+}
+.text-zoznamu {
+    background-color: aqua;
+    color: black;
+}    
